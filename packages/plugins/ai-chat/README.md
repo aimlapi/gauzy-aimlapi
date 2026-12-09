@@ -83,6 +83,7 @@ Providers are NOT part of this plugin. Each provider ships as its own backend pl
 |---|---|---|---|---|---|---|
 | `@gauzy/plugin-ai-provider-gauzy-ai` | `gauzy-ai` | 10 | placeholder (`chatCapable: false`) | — | — | `GAUZY_AI_BASE_URL` |
 | `@gauzy/plugin-ai-provider-openrouter` | `openrouter` | 20 | ✓ (+ Connect / PKCE, free tier) | — | — | `OPENROUTER_API_KEY`, `OPENROUTER_BASE_URL`, `OPENROUTER_PLATFORM_API_KEY` |
+| `@gauzy/plugin-ai-provider-aimlapi` | `aimlapi` | 25 | ✓ (OpenAI-compatible) | — | — | `AIMLAPI_API_KEY`, `AIMLAPI_BASE_URL` |
 | `@gauzy/plugin-ai-provider-vercel-gateway` | `vercel-gateway` | 30 | ✓ | — | — | `AI_GATEWAY_API_KEY`, `AI_GATEWAY_BASE_URL` |
 | `@gauzy/plugin-ai-provider-anthropic` | `anthropic` | 40 | ✓ (default model `claude-sonnet-5`) | — | — | `ANTHROPIC_API_KEY`, `ANTHROPIC_BASE_URL` |
 | `@gauzy/plugin-ai-provider-openai` | `openai` | 50 | ✓ | ✓ `gpt-4o-mini-transcribe` (default), `gpt-4o-transcribe`, `whisper-1` | — | `OPENAI_API_KEY`, `OPENAI_BASE_URL` |
